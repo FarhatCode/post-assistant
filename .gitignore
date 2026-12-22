@@ -1,0 +1,19 @@
+node_modules/
+out/
+release/
+dist/
+*.log
+.DS_Store
+
+# secrets / tokens
+eyJ*
+
+# caches
+__pycache__/
+*.tsbuildinfo
+runs/
+
+# local scratch
+*.local
+.env
+.env.*
